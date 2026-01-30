@@ -77,7 +77,7 @@ Crawls a URL and extracts content.
 }
 ```
 
-### Sample Curl **
+### Sample Curl
 
 ```curl
 
