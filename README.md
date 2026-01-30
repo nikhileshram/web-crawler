@@ -77,6 +77,17 @@ Crawls a URL and extracts content.
 }
 ```
 
+### Sample Curl **
+
+```curl
+
+curl --location 'https://fastapi-app-9142418391.us-central1.run.app/crawl' \
+--header 'Content-Type: application/json' \
+--data '{
+    "url": "http://www.amazon.com/Cuisinart-CPT-122-Compact-2-Slice-Toaster/dp/B009GQ034C/ref=sr_1_1?s=kitchen&ie=UTF8&qid=1431620315&sr=1-1&keywords=toaster"
+}'
+```
+
 ### `GET /health-check`
 Returns application status and version.
 
